@@ -8,11 +8,13 @@ Finishing a B.S. in Computer Science with a Data Science minor at Westminster Un
 
 ### What I build
 
-- **[backorder-prediction-capstone](https://github.com/cruzaddy91/backorder-prediction-capstone)** — End-to-end ETL and classification pipeline on a public SAP dataset. Leakage-safe order-time features, temporal holdout validation, logistic regression vs LightGBM, ROC-AUC 0.85. _Python, scikit-learn, LightGBM, pandas, pyarrow._
-- **[cloud-data-integration-patterns](https://github.com/cruzaddy91/cloud-data-integration-patterns)** — Runnable reference for source-to-target data integration: staging, reporting contracts, validation SQL, reconciliation, and UAT-style handoffs. Synthetic data throughout. _Python, SQL, Docker._
+- **[operational-health-dashboards](https://github.com/cruzaddy91/operational-health-dashboards)** — Runnable Prometheus + Grafana reference for health visibility over partial-ownership SaaS portfolios. Python emitter with fault injection, version-controlled alert rules and dashboard JSON, one-command Docker Compose demo. _Python, Prometheus, Grafana, Docker._
+- **[azure-bc-pbi-cli-patterns](https://github.com/cruzaddy91/azure-bc-pbi-cli-patterns)** — Bash + Azure CLI + raw REST patterns for driving Azure, Business Central, and Power BI from the terminal. Service-principal auth, recorded mocks for clone-and-try, smoke tests. _Bash, Azure CLI, REST._
 - **[release-validation-toolkit](https://github.com/cruzaddy91/release-validation-toolkit)** — Python package for release readiness: artifact diff, environment comparison, row-count and schema parity checks. Tested, CI-gated, publishable. _Python, pytest, GitHub Actions._
+- **[cloud-data-integration-patterns](https://github.com/cruzaddy91/cloud-data-integration-patterns)** — Runnable reference for source-to-target data integration: staging, reporting contracts, validation SQL, reconciliation, and UAT-style handoffs. Synthetic data throughout. _Python, SQL, Docker._
+- **[EnableCV-public](https://github.com/cruzaddy91/EnableCV-public)** — Public-safe portfolio derived from production data platform work: reporting validation, release-readiness checks, runbook automation, and SQL serving contracts. Sanitized examples in SQL, Python, and shell.
 - **[sql-mpp-performance-patterns](https://github.com/cruzaddy91/sql-mpp-performance-patterns)** — Hands-on performance patterns for distributed SQL: distribution strategy, indexing, columnstore, execution-plan walkthroughs. Runnable against a local container. _SQL, PostgreSQL, Docker._
-- **[platform-governance-playbook](https://github.com/cruzaddy91/platform-governance-playbook)** — RBAC, IAM, and observability patterns for cloud data platforms. Sample IaC fragments for role assignments and monitoring alerts. _Docs, Bicep, YAML._
+- **[backorder-prediction-capstone](https://github.com/cruzaddy91/backorder-prediction-capstone)** — End-to-end ETL and classification pipeline on a public SAP dataset. Leakage-safe order-time features, temporal holdout validation, logistic regression vs LightGBM, ROC-AUC 0.85. _Python, scikit-learn, LightGBM, pandas, pyarrow._
 
 ### Stack I work in daily
 
