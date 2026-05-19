@@ -1,5 +1,51 @@
 # Addy Cruz
 
+<p align="center">
+  <a href="../../automation/workspace-standards/README.md"><img src="https://img.shields.io/badge/docs-workspace--standards-0369a1?style=flat-square" alt="Workspace standards" /></a>
+  <a href="../../automation/templates/github-markdown/DOCUMENT_TEMPLATE.md"><img src="https://img.shields.io/badge/format-DOCUMENT__TEMPLATE-555555?style=flat-square" alt="Document template" /></a>
+</p>
+
+<p align="center"><strong>README</strong> · <code>portfolio/cruzaddy91/README.md</code></p>
+
+---
+
+## Contents
+
+| Section | Purpose |
+| :-- | :-- |
+| [Overview](#overview) | Audience, goal, and scope |
+| [Workflow](#workflow) | Procedures and checklists |
+| [Deep dive](#deep-dive) | Prior README text preserved below |
+| [Architecture](#architecture) | Context diagram |
+| [References](#references) | Links to workspace canon |
+
+---
+
+## Overview
+
+| Field | Value |
+| :-- | :-- |
+| **Audience** | Readers navigating this repository area |
+| **Goal** | Document layout, behavior, or pointers for this folder |
+| **Owner** | Repository maintainer |
+
+> [!NOTE]
+> This file follows the workspace README shell. Edit **Overview** and **Workflow** above the preserved block, or revise content inside **Deep dive**.
+
+---
+
+## Workflow
+
+- [ ] After substantive edits, confirm the **Deep dive** preserved section still matches reality.
+- [ ] Run `~/Workspace/automation/ssvc/validate.sh` when changing Markdown under umbrella default lint paths.
+
+---
+
+## Deep dive
+
+<details>
+<summary><strong>Prior README content (preserved)</strong></summary>
+
 ### Professional Software Engineer | Platform Engineer | SRE-minded
 
 Sole platform engineer and primary on-call contact for a production Azure Synapse environment: 38 pipelines, 23 datasets, 8 triggers, 130+ SQL serving objects, 100+ operational scripts. Daily work spans observability across partial-ownership SaaS systems (Business Central, vendor connectors, partner reporting), incident response, change controls, and AI-assisted operational tooling (Claude Code, agentic workflows).
@@ -35,3 +81,39 @@ Site Reliability Engineering, Platform Engineering, Cloud Engineering. Based in 
 - Portfolio: [https://addycportfolio.netlify.app](https://addycportfolio.netlify.app)
 - LinkedIn: [https://www.linkedin.com/in/cruzadam91](https://www.linkedin.com/in/cruzadam91)
 - Email: adam.cruz.cloud@gmail.com
+
+</details>
+
+---
+
+## Architecture
+
+```mermaid
+%%{init: {'theme':'neutral', 'flowchart': {'curve': 'basis'}, 'themeVariables': {'fontFamily': 'ui-sans-serif, system-ui, sans-serif'}}}%%
+flowchart LR
+  D[This folder] --> P[Parent project or workspace tree]
+```
+
+---
+
+## Markdown lint checklist (workspace)
+
+These align with the workspace [`.markdownlint.json`](../../.markdownlint.json) when that file is reachable from this path (nested repos often pick up config via guardrail hooks walking up to the workspace root).
+
+- **Fenced code blocks:** declare a language (`bash`, `text`, `mermaid`, …).
+- **Headings and lists:** keep one blank line after a heading before lists or body text.
+- **Tables:** align pipes with the header row.
+
+---
+
+## References
+
+| Resource | Notes |
+| :-- | :-- |
+| [DOCUMENT_TEMPLATE.md](../../automation/templates/github-markdown/DOCUMENT_TEMPLATE.md) | Canonical GitHub Markdown shell |
+| [Workspace standards README.md](../../automation/workspace-standards/README.md) | Bronze / Silver / Gold rubric |
+| [CLAUDE.md](../../CLAUDE.md) | Workspace index |
+
+---
+
+<!-- readme-normalize: workspace-template v1 -->
