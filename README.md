@@ -31,8 +31,8 @@ Response Force flight chief; then professional aviation, including flight instru
 Clean Room IV pharmacy technician role in a regulated healthcare environment. Operations rigor
 plus software is the thread that runs through everything I build.
 
-**Currently** open to Platform Engineering, Site Reliability Engineering, DevOps, Cloud
-Engineering, Data Engineering, and Software Engineering roles. What they have in common is the
+**Currently** open to Software Engineering, Cloud Engineering, Platform Engineering, Site
+Reliability Engineering and DevOps, and Data Engineering roles. What they have in common is the
 part I actually want, which is owning a system end to end rather than a slice of one.
 Relocating to Boise, Idaho. Open to remote nationally.
 
@@ -83,8 +83,8 @@ pytest, ruff, Claude Code, agentic AI workflows.
 
 ## Open to
 
-Platform Engineering, Site Reliability Engineering, DevOps, Cloud Engineering, Data
-Engineering, and Software Engineering, including roles posted as Software Development Engineer.
+Software Engineering, Cloud Engineering, Platform Engineering, Site Reliability Engineering and
+DevOps, and Data Engineering, including roles posted as Software Development Engineer.
 Backend-weighted rather than frontend-only, but the discipline label matters less to me than
 whether I own the thing end to end.
 
