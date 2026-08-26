@@ -31,7 +31,9 @@ Response Force flight chief; then professional aviation, including flight instru
 Clean Room IV pharmacy technician role in a regulated healthcare environment. Operations rigor
 plus software is the thread that runs through everything I build.
 
-**Currently** building toward a Platform Engineering or Site Reliability Engineering role.
+**Currently** open to Platform Engineering, Site Reliability Engineering, DevOps, Cloud
+Engineering, Data Engineering, and Software Engineering roles. What they have in common is the
+part I actually want, which is owning a system end to end rather than a slice of one.
 Relocating to Boise, Idaho. Open to remote nationally.
 
 **Education.** B.S. Computer Science with a Data Science minor, Westminster University, 2026.
@@ -81,9 +83,13 @@ pytest, ruff, Claude Code, agentic AI workflows.
 
 ## Open to
 
-Platform Engineering, Site Reliability Engineering, Cloud Engineering, and backend-weighted
-software engineering. Relocating to Boise, Idaho; open to remote nationally, and to on-site in
-Idaho, Washington, or Utah.
+Platform Engineering, Site Reliability Engineering, DevOps, Cloud Engineering, Data
+Engineering, and Software Engineering, including roles posted as Software Development Engineer.
+Backend-weighted rather than frontend-only, but the discipline label matters less to me than
+whether I own the thing end to end.
+
+Relocating to Boise, Idaho. Open to remote nationally, and to on-site in Idaho, Washington, or
+Utah.
 
 ## Contact
 
